@@ -1,0 +1,9 @@
+pipeline_id,pipeline_name,field_id,pipeline_type,length_km,capacity_barrels_per_day
+P01,Ebony North Line,F01,Onshore trunk,62,9000
+P02,Ebony South Line,F01,Onshore trunk,48,6000
+P03,Palm East Line,F02,Onshore trunk,35,8000
+P04,Palm West Line,F02,Onshore trunk,29,4500
+P05,Mangrove Creek Line,F03,Swamp flowline,41,10500
+P06,Mangrove Channel Line,F03,Swamp flowline,27,6500
+P07,Atlantic Subsea Line 1,F04,Subsea,18,17000
+P08,Atlantic Subsea Line 2,F04,Subsea,14,10000

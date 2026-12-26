@@ -1,0 +1,21 @@
+well_id,well_name,field_id,well_type,start_year,baseline_output_barrels_per_day,pipeline_id
+W01,Ebony Ridge 1,F01,Producer,2014,2800,P01
+W02,Ebony Ridge 2,F01,Producer,2016,2400,P01
+W03,Ebony Ridge 3,F01,Producer,2018,2200,P01
+W04,Ebony Ridge 4,F01,Producer,2019,2600,P02
+W05,Ebony Ridge 5,F01,Producer,2022,2000,P02
+W06,Palm Basin 1,F02,Producer,2015,2500,P03
+W07,Palm Basin 2,F02,Producer,2017,2000,P03
+W08,Palm Basin 3,F02,Producer,2018,1800,P03
+W09,Palm Basin 4,F02,Producer,2021,1500,P04
+W10,Palm Basin 5,F02,Producer,2023,1700,P04
+W11,Mangrove Flats 1,F03,Producer,2016,3200,P05
+W12,Mangrove Flats 2,F03,Producer,2017,2800,P05
+W13,Mangrove Flats 3,F03,Producer,2019,2600,P05
+W14,Mangrove Flats 4,F03,Producer,2020,2500,P06
+W15,Mangrove Flats 5,F03,Producer,2024,2400,P06
+W16,Atlantic Shelf 1,F04,Producer,2018,5200,P07
+W17,Atlantic Shelf 2,F04,Producer,2019,4800,P07
+W18,Atlantic Shelf 3,F04,Producer,2021,4500,P07
+W19,Atlantic Shelf 4,F04,Producer,2022,4100,P08
+W20,Atlantic Shelf 5,F04,Producer,2024,3900,P08
